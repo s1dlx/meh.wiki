@@ -16,4 +16,12 @@ $$M = (1-\beta)\left[(1 - \alpha) \times A + \alpha B \right]+\beta C$$
 
 ### triple_sum                                                               
 
-$$M = (1 - \alpha - \beta) \times A + \alpha B + \beta C$$    
+$$M = (1 - \alpha - \beta) \times A + \alpha B + \beta C$$
+
+### similarity_add_difference
+
+$$ M=M(\alpha, A, B, C) $$ 
+
+### transmogrify_distribution
+
+$$ M = M(A, B) $$
