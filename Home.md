@@ -1,5 +1,3 @@
-Merging modes
-
 ### weighted_sum
 
 $$M = (1 - \alpha)\times A + \alpha B$$
