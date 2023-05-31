@@ -8,7 +8,7 @@ $$M = A + \alpha (B - C)$$
 
 ### weighted_subtraction
 
-$$ (A - \alpha \times \beta \times B) / (1 - \alpha \times \beta) $$
+$$ M = \frac{(A - \alpha \times \beta \times B)}{(1 - \alpha \times \beta)} $$
 
 ### sum_twice
 
