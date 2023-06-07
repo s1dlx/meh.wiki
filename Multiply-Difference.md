@@ -50,11 +50,11 @@ Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3027539060, Size: 512x5
 
 ## Special Cases
 
-### $C > B > A$
+### C > B > A
 
 If $C$ is a base of $B$ and $B$ is a base of $A$, then $B$ will filter any weight in $A$ that diverges too much from $C$. In this case, $B$ will act as a kind of filter on $A$.
 
-### $A = B$
+### A = B
 
 By putting the same model for $A$ and $B$, we get a simple weighted sum between $C$ and $A$:
 
