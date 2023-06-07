@@ -1,4 +1,4 @@
-Multiply difference computes the shared characteristics between two models $A$ and $B$, with respect to a third model $C$ used as the origin of the operation. It emphasizes the common traits between models $A$ and $B$, discarding weights that disagree.
+Multiply difference preserves the shared characteristics between two models $A$ and $B$, with respect to a third model $C$ used as the origin of the operation. It emphasizes the common traits between models $A$ and $B$, discarding weights that disagree.
 
 The formulae for multiply difference is:
 
