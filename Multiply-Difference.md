@@ -2,7 +2,7 @@ Multiply difference preserves the shared characteristics between two models $A$ 
 
 The formulae for multiply difference is:
 
-$$M = C + \alpha S(|(A-C)|^{1-\alpha} \times |(B-C)|^\alpha, (1-\beta) \times A + \beta B - C)$$
+$$M = C + S(|A - C|^{1-\alpha} \times |B - C|^\alpha, (1 - \beta) \times A + \beta B - C)$$
 
 Where $S(v, u)$ copies the signs of $u$ and applies them to $v$ element-wise.
 
@@ -56,18 +56,14 @@ If $C$ is a base of $B$ and $B$ is a base of $A$, then $B$ will filter any weigh
 
 ### A = B
 
-By putting the same model for $A$ and $B$, we get a simple weighted sum between $C$ and $A$:
+By putting the same model for $A$ and $B$, we get $A$:
 
-$$C + \alpha \times S(\sqrt{|(A - C) \times (B - C)|}, 2A - 2C)$$
+$$C + S(|A - C|^{1 - \alpha} \times |A - C|^\alpha, (1 - \beta) \times A + \beta A - C)$$
 
-$$= C + \alpha \times S(\sqrt{(A - C)^2}, 2(A - C))$$
+$$= C + S(|A - C|^{1 - \alpha + \alpha}, A - C)$$
 
-$$= C + \alpha \times S(|A - C|, A - C)$$
+$$= C + S(|A - C|, A - C)$$
 
-$$= C + \alpha \times (A - C)$$
+$$= C + A - C$$
 
-$$= C + \alpha \times A - \alpha \times C$$
-
-$$= C - \alpha \times C + \alpha \times A$$
-
-$$= (1 - \alpha) \times C + \alpha \times A$$
+$$= A$$
