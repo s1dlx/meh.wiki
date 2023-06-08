@@ -87,7 +87,7 @@ $$ M = M(\alpha, \beta, A, B) $$
 
 ### multiply_difference
 
-$$ M = C + S(|(A - C)^{1 - \alpha} (B - C)^\alpha|, (1 - \alpha)\times A + \alpha B - C) $$
+$$ M = C + S(|(A - C)^{1 - \alpha} (B - C)^\alpha|, (1 - \beta)\times A + \beta B - C) $$
 
 Where $S(v, u)$ copies the signs of $u$ and applies them to $v$ element-wise.
 
