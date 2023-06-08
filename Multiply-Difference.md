@@ -2,7 +2,7 @@ Multiply difference preserves the shared characteristics between two models $A$ 
 
 The formulae for multiply difference is:
 
-$$M = C + \alpha S(\sqrt{|(A - C) \times (B - C)|}, A + B - 2C)$$
+$$M = C + \alpha S(|(A-C)|^{1-\alpha} \times |(B-C)|^\alpha, (1-\beta) \times A + \beta B - C)$$
 
 Where $S(v, u)$ copies the signs of $u$ and applies them to $v$ element-wise.
 
