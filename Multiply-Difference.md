@@ -18,7 +18,9 @@ $B$: Lyriel [civitai](https://civitai.com/models/22922/lyriel)
 
 $C$: Realistic Vision v2.0 [civitai](https://civitai.com/models/4201/realistic-vision-v20)
 
-$\alpha$: 1.0
+$\alpha$: 0.5
+
+$\beta$: 0.0
 
 Generation params:
 
@@ -28,7 +30,7 @@ Negative prompt: worst quality low resolution draft, monochrome
 Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2515498628, Size: 512x512, Model hash: d7465e52e1, Model: ghostmix_v12, Denoising strength: 0.5, Hires upscale: 2, Hires steps: 20, Hires upscaler: 4x_DPED, Script: X/Y/Z plot, X Type: Checkpoint name, X Values: "ghostmix_v12.safetensors [d7465e52e1],lyriel_v16.safetensors [ec6f68ea63],Realistic_Vision_V1.4.safetensors [21c6d51e3e],wiki_muldif.safetensors"
 ```
 
-![image](https://github.com/s1dlx/meh/assets/32277961/c61f8a05-62a0-4b77-9405-86d0e00506a4)
+![image](https://github.com/s1dlx/meh/assets/32277961/4fc49513-5443-44ed-9488-198e47c0bed7)
 
 $A$: GhostMix [civitai](https://civitai.com/models/36520/ghostmix)
 
