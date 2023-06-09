@@ -32,24 +32,6 @@ Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 2515498628, Size: 512x5
 
 ![image](https://github.com/s1dlx/meh/assets/32277961/4fc49513-5443-44ed-9488-198e47c0bed7)
 
-$A$: GhostMix [civitai](https://civitai.com/models/36520/ghostmix)
-
-$B$: Lyriel [civitai](https://civitai.com/models/22922/lyriel)
-
-$C$: Realistic Vision v2.0 [civitai](https://civitai.com/models/4201/realistic-vision-v20)
-
-$\alpha$: 1.0
-
-Generation params:
-
-```
-stellar night of sparkling micro explosions, end of the world, massive yzyoljxv, best quality, 8k, deep emotional catastrophe, masterpiece
-Negative prompt: worst quality low resolution draft, monochrome, movie title
-Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 3027539060, Size: 512x512, Model hash: d7465e52e1, Model: ghostmix_v12, Denoising strength: 0.5, Hires upscale: 2, Hires steps: 20, Hires upscaler: 4x_DPED, Script: X/Y/Z plot, X Type: Checkpoint name, X Values: "ghostmix_v12.safetensors [d7465e52e1],lyriel_v16.safetensors [ec6f68ea63],Realistic_Vision_V1.4.safetensors [21c6d51e3e],wiki_muldif.safetensors"
-```
-
-![image](https://github.com/s1dlx/meh/assets/32277961/3b30ea15-4a7a-4133-8dc6-f05ac9d57c8b)
-
 ## Special Cases
 
 ### C > B > A
