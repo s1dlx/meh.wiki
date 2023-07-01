@@ -8,6 +8,8 @@ Where $S(v, u)$ copies the signs of $u$ and applies them to $v$ element-wise.
 
 When a particular parameter in $A$ has a very small difference with the corresponding parameter in $C$, then the multiplication ensures that the corresponding parameter difference between $B$ and $C$ becomes smaller. The same applies from $B$ to $A$. The multiplication between the two differences produces a squared difference, which the fractional exponents $1-\alpha$ and $\alpha$ turn back into a linear difference.
 
+This linear difference is the absolute value of a proper difference, since a fractional power of a negative number isn't always defined. $S$ is used to polarize the resulting absolute difference to a proper difference. $C$ is then added back to create the final merged model.
+
 A parallel with logic can be drawn for this method. In some contexts, addition and logical OR are used interchangeably. Similarly, multiplication and logical AND can sometimes have the same meaning. Looking at it this way, multiply difference can be seen as an AND operation on the traits of $A$ and $B$ relative to $C$.
 
 ## Examples
